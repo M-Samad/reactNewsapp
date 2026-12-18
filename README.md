@@ -1,3 +1,13 @@
+# Jhunjhunewala News
+
+One of my early learning projects (Nov to Dec 2022), from before my first job. Archived here from my LinkedIn profile.
+
+Tech stack: React, JavaScript, HTML, CSS, Bootstrap
+
+A news web app that gets news from a news API, with a category navbar, infinite scroll, and a search bar to find news by interest.
+
+---
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

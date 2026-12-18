@@ -1,5 +1,7 @@
 # Jhunjhunewala News
 
+Live demo: http://m-samad.github.io/reactNewsapp
+
 One of my early learning projects (Nov to Dec 2022), from before my first job. Archived here from my LinkedIn profile.
 
 Tech stack: React, JavaScript, HTML, CSS, Bootstrap
